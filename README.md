@@ -1,37 +1,63 @@
-<img src="https://rishavanand.github.io/static/images/greetings.gif" align="center" style="width: 100%" />
-</br>
-<h2> Connect with me on 👇</h2>
-<a href="https://www.linkedin.com/in/muskan-rani-980553188/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn--blue" />
-</a>
-<a href="https://www.hackerrank.com/MuskanRani" target="_blank">
-<img src="https://img.shields.io/badge/HackerRank--darkgreen" ;></img></a>
-</a> 
-<a href="https://twitter.com/_muskan_gupta_" target="_blank">
-<img src="https://img.shields.io/badge/Twitter--blue" />
-</a>
-</a> 
-<a href="https://leetcode.com/Muskan_Rani/" target="_blank">
-<img src="https://img.shields.io/badge/LeetCode--blue" />
-</a>
+# 👋 Hola, soy Mohamed
 
-<br/> 
+### 💻 Estudiante de Desarrollo de Aplicaciones Web (DAW)
 
-<h2> Github Stats </h2> 
-<a href="https://github.com/muskanrani/github-readme-stats"><img align="left" width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muskanrani&layout=compact&theme=tokyonight" /></a>
-<img width="55%" src="https://github-readme-streak-stats.herokuapp.com/?user=muskanrani&theme=tokyonight" alt="muskanrani" />
-<br/>
+¡Bienvenido a mi perfil de GitHub! 🚀
 
-![](https://komarev.com/ghpvc/?username=muskanrani&color=brightgreen)
-![](https://visitor-badge.glitch.me/badge?page_id=muskanrani.muskanrani)
-<img src="https://img.shields.io/github/forks/muskanrani/muskanrani?style=social"></img>
-<h2>See my portfolio <img src="https://raw.githubusercontent.com/ItsAnunesS/ItsAnunesS/master/src/img/parrots/flags/indiaparrot.gif" width="30" height="40"/></h2>
-https://muskanrani.github.io/Portfolio/
-<img align='right' src='https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif' width='200"'>
-<!-- <img align='right' src='https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif' width='200'> -->
-<h3>Or you can scan this QR Code 👇🏻</h3>
-<img src="https://github.com/muskanrani/muskanrani/blob/master/qrcode_muskanrani.github.io.png"  style="width: 20%" />
-<img height="120" alt="Thanks for visiting me" width="100%" src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/marquee.svg" />
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer&width=100"/>
+Soy estudiante de **Desarrollo de Aplicaciones Web (DAW)** en España y estoy empezando mi camino en el mundo de la programación.
+
+Mi objetivo es aprender, practicar y desarrollar proyectos reales para mejorar mis habilidades como programador.
+
+---
+
+## 🛠️ Tecnologías que estoy aprendiendo
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 </p>
+
+---
+
+## 📚 Actualmente estoy aprendiendo
+
+- HTML y CSS: creación y diseño de páginas web.
+- Java: fundamentos de programación y programación orientada a objetos.
+- Bases de datos: SQL y MySQL.
+- Git y GitHub: control de versiones.
+- Sistemas informáticos y herramientas de desarrollo.
+
+---
+
+## 🚀 Mis proyectos
+
+- **MiOrdenador:** proyecto práctico para aprender HTML y CSS.
+- **Ejercicios Java:** prácticas de programación y orientación a objetos.
+- **Proyectos DAW:** pequeños proyectos y ejercicios realizados durante mis estudios.
+
+---
+
+## 🎯 Mis objetivos
+
+- Mejorar mis habilidades de programación.
+- Aprender JavaScript y nuevas tecnologías web.
+- Crear proyectos cada vez más completos.
+- Construir mi propio portfolio de desarrollador.
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mohamed-codes26&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mohamed-codes26&layout=compact&theme=tokyonight)
+
+---
+
+### 🌱 Every expert was once a beginner.
+
+**Gracias por visitar mi perfil. ¡Seguimos aprendiendo!** 👨‍💻
